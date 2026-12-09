@@ -1,0 +1,7 @@
+config.json
+blocklist.json
+blocklist.json.tmp
+examples/demo-access.log
+examples/demo-blocklist.json
+*.log
+__pycache__/
