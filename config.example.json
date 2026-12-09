@@ -1,0 +1,1 @@
+{"alert_cooldown_seconds":300,"block_seconds":600,"blocklist_path":"blocklist.json","log_format":"auto","logs":["access.log"],"max_404":30,"max_auth_fail":10,"max_requests":100,"telegram":{"bot_token":"","chat_id":""},"whitelist":["127.0.0.1","::1"],"window_seconds":10}
